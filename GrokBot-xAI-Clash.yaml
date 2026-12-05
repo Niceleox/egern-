@@ -1,0 +1,12 @@
+# Mihomo rule provider (behavior: domain)
+# +. matches the domain and its subdomains. Bare names match exactly.
+payload:
+  - +.cursor.sh
+  - +.cursorvm.com
+  - +.cursor-cdn.com
+  - +.cursorapi.com
+  - +.cursor.com
+  - +.x.ai
+  - +.spacexsi.com
+  - auth.grokusercontent.com
+  - auth.grokipedia.com
