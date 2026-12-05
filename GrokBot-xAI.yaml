@@ -1,0 +1,17 @@
+# Egern 规则集，与原 Twitter.yaml 搭配使用。
+domain_suffix_set:
+  # Grok Bot 桌面版的 API、云电脑、静态资源、扩展市场与更新。
+  - cursor.sh
+  - cursorvm.com
+  - cursor-cdn.com
+  - cursorapi.com
+  - cursor.com
+
+  # xAI API、控制台、Grok Bot 入口和共享登录。
+  - x.ai
+  - spacexsi.com
+
+domain_set:
+  # 共享登录使用的其他主机。
+  - auth.grokusercontent.com
+  - auth.grokipedia.com
