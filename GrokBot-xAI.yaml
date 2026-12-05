@@ -1,17 +1,73 @@
-# Egern 规则集，与原 Twitter.yaml 搭配使用。
+# Egern rules for X, Grok, Grok Bot, and xAI API.
+# X/Twitter entries from Repcz/Tool.
+# https://raw.githubusercontent.com/Repcz/Tool/X/Egern/Rules/Twitter.yaml
+#
+# MIT License
+#
+# Copyright (c) 2024 Repcz
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+no_resolve: true
 domain_suffix_set:
-  # Grok Bot 桌面版的 API、云电脑、静态资源、扩展市场与更新。
-  - cursor.sh
-  - cursorvm.com
+  - ads-twitter.com
+  - cms-twdigitalassets.com
   - cursor-cdn.com
-  - cursorapi.com
   - cursor.com
-
-  # xAI API、控制台、Grok Bot 入口和共享登录。
-  - x.ai
+  - cursor.sh
+  - cursorapi.com
+  - cursorvm.com
+  - grok.com
+  - periscope.tv
+  - pscp.tv
   - spacexsi.com
-
+  - t.co
+  - tellapart.com
+  - tweetdeck.com
+  - twimg.co
+  - twimg.com
+  - twimg.org
+  - twitpic.com
+  - twitter.biz
+  - twitter.com
+  - twitter.jp
+  - twittercommunity.com
+  - twitterflightschool.com
+  - twitterinc.com
+  - twitteroauth.com
+  - twitterstat.us
+  - twtrdns.net
+  - twttr.com
+  - twttr.net
+  - twvid.com
+  - vine.co
+  - x.ai
+  - x.com
 domain_set:
-  # 共享登录使用的其他主机。
-  - auth.grokusercontent.com
   - auth.grokipedia.com
+  - auth.grokusercontent.com
+ip_cidr_set:
+  - 104.244.42.0/21
+  - 192.133.76.0/22
+  - 199.16.156.0/22
+  - 199.59.148.0/22
+  - 199.96.56.0/21
+  - 202.160.128.0/22
+  - 209.237.192.0/19
+  - 69.195.160.0/19
